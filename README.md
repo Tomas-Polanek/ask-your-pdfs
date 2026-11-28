@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/icon.svg" alt="Ask Your PDFs" width="112" />
+  <img src="docs/icon.png" alt="Ask Your PDFs" width="112" />
 </p>
 
 # Ask Your PDFs
