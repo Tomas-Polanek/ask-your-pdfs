@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="docs/icon.svg" alt="Ask Your PDFs" width="112" />
+</p>
+
 # Ask Your PDFs
 
 A Python RAG application that ingests a folder of PDFs and answers questions with page-level
